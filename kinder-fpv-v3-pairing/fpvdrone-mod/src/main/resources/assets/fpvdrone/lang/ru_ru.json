@@ -1,0 +1,21 @@
+{
+  "item.fpvdrone.launcher": "Пусковая FP-1 ЧВК «Киндер»",
+  "item.fpvdrone.launcher_shahed": "Пусковая «Шахед-Вара» ЧВК «Киндер»",
+  "item.fpvdrone.launcher_lyutyy": "Пусковая «Лютый» ЧВК «Киндер»",
+  "item.fpvdrone.launcher_fp1": "Пусковая FP-1 ЧВК «Киндер»",
+  "item.fpvdrone.monitor": "Монитор оператора ЧВК «Киндер»",
+  "item.fpvdrone.goggles": "FPV-очки «Киндер»",
+  "item.fpvdrone.controller": "Пульт управления ЧВК «Киндер»",
+  "entity.fpvdrone.shahed": "Шахед-Вара",
+  "entity.fpvdrone.lyutyy": "Лютый",
+  "entity.fpvdrone.fp1": "FP-1 «Киндер»",
+  "screen.fpvdrone.range": "Дальность полёта дронов",
+  "message.fpvdrone.piloting": "FPV-режим: W/S — вперёд/назад, A/D — вбок, мышь — курс. Shift — слезть (дрон уйдёт в авто-режим)",
+  "message.fpvdrone.no_drone": "Свободных дронов рядом нет — сначала запустите их пусковой установкой",
+  "message.fpvdrone.already": "Вы уже управляете дроном",
+  "message.fpvdrone.range_set": "Дальность: %s блоков",
+  "message.fpvdrone.linked": "Привязано: %s — прибор теперь работает с этим дроном",
+  "message.fpvdrone.linked_missing": "Привязанный дрон не найден — привяжите прибор заново (ПКМ по дрону)",
+  "message.fpvdrone.retarget_one": "Привязанный дрон перенаправлен на новую цель",
+  "message.fpvdrone.retarget_all": "Перенацелено дронов: %s"
+}

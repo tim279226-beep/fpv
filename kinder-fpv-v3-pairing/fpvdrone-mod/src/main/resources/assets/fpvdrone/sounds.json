@@ -1,0 +1,16 @@
+{
+  "drone_launch": {
+    "sounds": [
+      {
+        "name": "fpvdrone:drone_launch"
+      }
+    ]
+  },
+  "drone_explosion": {
+    "sounds": [
+      {
+        "name": "fpvdrone:drone_explosion"
+      }
+    ]
+  }
+}

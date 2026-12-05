@@ -1,0 +1,21 @@
+{
+  "item.fpvdrone.launcher": "Kinder PMC FP-1 Launcher",
+  "item.fpvdrone.launcher_shahed": "Kinder PMC Shahed-Vara Launcher",
+  "item.fpvdrone.launcher_lyutyy": "Kinder PMC Lyutyy Launcher",
+  "item.fpvdrone.launcher_fp1": "Kinder PMC FP-1 Launcher",
+  "item.fpvdrone.monitor": "Kinder PMC Operator Monitor",
+  "item.fpvdrone.goggles": "Kinder PMC FPV Goggles",
+  "item.fpvdrone.controller": "Kinder PMC Ground Control",
+  "entity.fpvdrone.shahed": "Shahed-Vara",
+  "entity.fpvdrone.lyutyy": "Lyutyy",
+  "entity.fpvdrone.fp1": "Kinder FP-1",
+  "screen.fpvdrone.range": "Drone flight range",
+  "message.fpvdrone.piloting": "FPV mode: W/S - forward/back, A/D - strafe, mouse - heading. Shift - dismount (drone switches to auto mode)",
+  "message.fpvdrone.no_drone": "No free drones nearby - launch one with a launcher first",
+  "message.fpvdrone.already": "You are already piloting a drone",
+  "message.fpvdrone.range_set": "Range: %s blocks",
+  "message.fpvdrone.linked": "Linked: %s - this device now works with this drone",
+  "message.fpvdrone.linked_missing": "Linked drone not found - link the device again (right-click a drone)",
+  "message.fpvdrone.retarget_one": "Linked drone retargeted",
+  "message.fpvdrone.retarget_all": "Retargeted drones: %s"
+}
